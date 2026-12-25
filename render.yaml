@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: pravix-music-website
+    runtime: node
+    plan: free
+    rootDir: website
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_VERSION
+        value: 22.11.0
+      - key: PORT
+        value: 10000
+      - key: ADMIN_EMAILS
+        value: prince.kumar.dev.in@gmail.com
+      - key: UPI_DESTINATION_ID
+        value: prince6219@axl
+      - key: UPI_PAYEE_NAME
+        value: PRAVIX MUSIX AI
